@@ -61,6 +61,7 @@ export const AuthGateModal = () => {
       await signInWithGoogle()
     } catch (err) {
       toast.error(err.message || 'Google sign-in failed')
+    } finally {
       setGoogleLoading(false)
     }
   }
